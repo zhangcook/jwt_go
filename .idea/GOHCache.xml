@@ -35,6 +35,13 @@
     </option>
     <option name="scannedPathMapping">
       <map>
+        <entry key="file://$PROJECT_DIR$/../cook/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755867259238" />
+            </ScannedPath>
+          </value>
+        </entry>
         <entry key="file://$PROJECT_DIR$/config/config.go">
           <value>
             <ScannedPath>
