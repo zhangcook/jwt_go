@@ -38,7 +38,7 @@
         <entry key="file://$PROJECT_DIR$/../cook/main.go">
           <value>
             <ScannedPath>
-              <option name="lastModified" value="1755867259238" />
+              <option name="lastModified" value="1755867844738" />
             </ScannedPath>
           </value>
         </entry>
@@ -71,7 +71,7 @@
         <entry key="file://$PROJECT_DIR$/gin-jwt/jwt.go">
           <value>
             <ScannedPath>
-              <option name="lastModified" value="1755867451973" />
+              <option name="lastModified" value="1755867787086" />
             </ScannedPath>
           </value>
         </entry>
@@ -92,6 +92,13 @@
                   <option value="JWT" />
                 </list>
               </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://D:/go/GOPATH/pkg/mod/github.com/zhangcook/jwt_go@v0.0.0-20250822121555-6dc3a146a0d1/gin-jwt/jwt.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755867793742" />
             </ScannedPath>
           </value>
         </entry>
