@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GoORMHelperCache">
+    <option name="schemaMapping">
+      <map>
+        <entry key="AuthenticationInformation">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/unilt.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GinAuthenticationInformation">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/unilt.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JWT">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/unilt.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PermissionInformation">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/config/config.go" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="scannedPathMapping">
+      <map>
+        <entry key="file://$PROJECT_DIR$/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755855105479" />
+              <option name="schema">
+                <list>
+                  <option value="PermissionInformation" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/config/consts.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755863074851" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/config/global.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755863875889" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/gin/jwt.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755864510801" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/unilt.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755864481761" />
+              <option name="schema">
+                <list>
+                  <option value="AuthenticationInformation" />
+                  <option value="JWT" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="tableStructMapping">
+      <map>
+        <entry key="authentication_information" value="AuthenticationInformation" />
+        <entry key="gin_authentication_information" value="GinAuthenticationInformation" />
+        <entry key="jwt" value="JWT" />
+        <entry key="permission_information" value="PermissionInformation" />
+      </map>
+    </option>
+    <option name="lastTimeChecked" value="1755854193357" />
+  </component>
+</project>
