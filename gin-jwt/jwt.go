@@ -1,4 +1,4 @@
-package gin_jwt
+package gin
 
 import (
 	"errors"
